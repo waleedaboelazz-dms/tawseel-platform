@@ -4,7 +4,7 @@ import { IdentityAccessService } from './identity-access.service';
 import { CreateUserDto } from './dto/create-user.dto';
 import { LoginDto } from './dto/login.dto';
 
-@Controller('auth')
+@Controller('identity-access')
 export class IdentityAccessController {
   constructor(private readonly identityAccessService: IdentityAccessService) {}
 
